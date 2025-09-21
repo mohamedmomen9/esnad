@@ -16,6 +16,7 @@ return new class extends Migration
             $table->string('name')->unique();
             $table->unsignedBigInteger('stock_grams');
             $table->unsignedBigInteger('low_limit');
+            $table->dateTime('low_stock_notified_at')->nullable();
             $table->timestamps();
         });
     }
