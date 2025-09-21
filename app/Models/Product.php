@@ -7,7 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Product extends Model
 {
-    protected $gaurded = ['id'];
+    protected $gaurded = [];
+
     
     public function ingredients() {
         return $this->belongsToMany(Ingredient::class, 'product_ingredient')

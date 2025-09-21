@@ -115,4 +115,5 @@ return [
         'name' => env('MAIL_FROM_NAME', 'Example'),
     ],
 
+    'admin_email' => env('DEFAULT_ALERT_EMAIL', 'email@example.com'),
 ];

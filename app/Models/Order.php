@@ -2,13 +2,14 @@
 
 namespace App\Models;
 
+use App\Models\OrderProduct;
 use Illuminate\Database\Eloquent\Model;
 
 class Order extends Model
 {
     protected $gaurded = ['id'];
     
-    public function product() {
-        return $this->belongsTo(Product::class);
+    public function products() {
+        return $this->hasMany(OrderProduct::class);
     }
 }

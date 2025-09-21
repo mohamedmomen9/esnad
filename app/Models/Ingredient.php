@@ -13,4 +13,9 @@ class Ingredient extends Model
         return $this->belongsToMany(Product::class, 'product_ingredient')
             ->withPivot('grams_per_unit');
     }
+
+    public function belowThreshold(): bool
+    {
+        return $this->stock_grams < $this->low_limit;
+    }
 }
